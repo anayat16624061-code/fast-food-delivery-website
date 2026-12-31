@@ -1,0 +1,6 @@
+{
+  "name": "Ember Crust — Fast Food Delivery & Management System",
+  "description": "Complete fast food delivery storefront, ordering system, order tracking, WhatsApp ordering, and integrated restaurant admin dashboard with analytics, inventory, and LocalStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
